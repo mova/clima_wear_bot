@@ -1,0 +1,21 @@
+607342102:
+  chat_id: 607342102
+  location:
+  - 49.807574
+  - 8.471063
+  messages:
+    38:
+      chat:
+        first_name: Moritz
+        id: 607342102
+        type: private
+      date: 1760704719
+      from:
+        first_name: Moritz
+        id: 607342102
+        is_bot: false
+        language_code: es
+      location:
+        latitude: 49.807574
+        longitude: 8.471063
+      message_id: 38
